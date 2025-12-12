@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{289A96E5-D486-438C-84B3-BF2801E6D1A2}|ConsoleAppScreen\\ConsoleAppScreen.csproj|c:\\users\\kasa.gergely\\desktop\\screen projekt\\consoleappscreen\\models\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{289A96E5-D486-438C-84B3-BF2801E6D1A2}|ConsoleAppScreen\\ConsoleAppScreen.csproj|solutionrelative:consoleappscreen\\models\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{289A96E5-D486-438C-84B3-BF2801E6D1A2}|ConsoleAppScreen\\ConsoleAppScreen.csproj|c:\\users\\kasa.gergely\\desktop\\screen projekt\\consoleappscreen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{289A96E5-D486-438C-84B3-BF2801E6D1A2}|ConsoleAppScreen\\ConsoleAppScreen.csproj|solutionrelative:consoleappscreen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{289A96E5-D486-438C-84B3-BF2801E6D1A2}|ConsoleAppScreen\\ConsoleAppScreen.csproj|c:\\users\\kasa.gergely\\desktop\\screen projekt\\consoleappscreen\\consoleappscreen.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{289A96E5-D486-438C-84B3-BF2801E6D1A2}|ConsoleAppScreen\\ConsoleAppScreen.csproj|solutionrelative:consoleappscreen\\consoleappscreen.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Screen.cs",
+              "DocumentMoniker": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\ConsoleAppScreen\\Models\\Screen.cs",
+              "RelativeDocumentMoniker": "ConsoleAppScreen\\Models\\Screen.cs",
+              "ToolTip": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\ConsoleAppScreen\\Models\\Screen.cs",
+              "RelativeToolTip": "ConsoleAppScreen\\Models\\Screen.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:04:15.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\ConsoleAppScreen\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppScreen\\Program.cs",
+              "ToolTip": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\ConsoleAppScreen\\Program.cs",
+              "RelativeToolTip": "ConsoleAppScreen\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T08:00:19.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleAppScreen",
+              "DocumentMoniker": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\ConsoleAppScreen\\ConsoleAppScreen.csproj",
+              "RelativeDocumentMoniker": "ConsoleAppScreen\\ConsoleAppScreen.csproj",
+              "ToolTip": "C:\\Users\\kasa.gergely\\Desktop\\Screen projekt\\ConsoleAppScreen\\ConsoleAppScreen.csproj",
+              "RelativeToolTip": "ConsoleAppScreen\\ConsoleAppScreen.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T08:00:14.781Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
